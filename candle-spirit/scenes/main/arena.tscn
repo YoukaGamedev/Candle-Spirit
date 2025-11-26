@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bcurixtn3h01b"]
+
+[ext_resource type="Script" uid="uid://5y5luoa8dks5" path="res://scripts/main/arena.gd" id="1_ohxrb"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_bygdi"]
+size = Vector2(20, 20)
+
+[node name="Arena" type="Node3D"]
+script = ExtResource("1_ohxrb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_bygdi")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 15, 0)
+projection = 1
+size = 12.0

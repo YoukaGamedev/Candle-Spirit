@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://bpe1h2tn47g0o"]
+
+[node name="PowerupSelection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PowerUpContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 245.0
+offset_top = 224.0
+offset_right = -244.0
+offset_bottom = -236.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PowerupPanel" type="Panel" parent="PowerUpContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PowerUp" type="VBoxContainer" parent="PowerUpContainer/PowerupPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="PowerUpContainer/PowerupPanel/PowerUp"]
+layout_mode = 2
+text = "Bigger
+
+hahahahahahhahahahah
+
+haha
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+autowrap_trim_flags = 64
+
+[node name="Button" type="Button" parent="PowerUpContainer/PowerupPanel/PowerUp"]
+layout_mode = 2
+text = "Chose"
+
+[node name="PowerupPanel2" type="Panel" parent="PowerUpContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PowerUp" type="VBoxContainer" parent="PowerUpContainer/PowerupPanel2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="PowerUpContainer/PowerupPanel2/PowerUp"]
+layout_mode = 2
+text = "Bigger
+
+hahahahahahhahahahah
+
+haha
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+autowrap_trim_flags = 64
+
+[node name="Button" type="Button" parent="PowerUpContainer/PowerupPanel2/PowerUp"]
+layout_mode = 2
+text = "Chose"
+
+[node name="PowerupPanel3" type="Panel" parent="PowerUpContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PowerUp" type="VBoxContainer" parent="PowerUpContainer/PowerupPanel3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="PowerUpContainer/PowerupPanel3/PowerUp"]
+layout_mode = 2
+text = "Bigger
+
+hahahahahahhahahahah
+
+haha
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+autowrap_trim_flags = 64
+
+[node name="Button" type="Button" parent="PowerUpContainer/PowerupPanel3/PowerUp"]
+layout_mode = 2
+text = "Chose"
